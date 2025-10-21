@@ -1,0 +1,8 @@
+button {
+  border: none;
+  background-color: unset;
+  width: 5rem;
+}
+button img {
+  width: 100%;
+}
